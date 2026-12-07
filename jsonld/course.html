@@ -1,0 +1,34 @@
+<!--
+  JSON-LD Course — Kit "Apareça no Google e no ChatGPT" (INEMA, MIT)
+  Para: a página de UM curso (on-line ou presencial).
+  provider ..... quem oferece (você ou a sua escola)
+  offers ....... preço; para curso grátis use "price": "0"
+  hasCourseInstance  como e quando acontece ("online" ou "onsite")
+  inLanguage ... idioma do curso ("pt-BR")
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "name": "TROQUE Nome do Curso",
+  "description": "TROQUE O que a pessoa aprende e para quem é o curso.",
+  "url": "https://TROQUE-seusite.com.br/cursos/TROQUE",
+  "inLanguage": "pt-BR",
+  "provider": {
+    "@type": "Organization",
+    "name": "TROQUE Nome da Escola ou o Seu Nome",
+    "url": "https://TROQUE-seusite.com.br/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "category": "TROQUE Free ou Paid",
+    "price": "0",
+    "priceCurrency": "BRL"
+  },
+  "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "online",
+    "courseWorkload": "PT10H"
+  }
+}
+</script>

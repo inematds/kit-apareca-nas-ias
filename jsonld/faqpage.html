@@ -1,0 +1,33 @@
+<!--
+  JSON-LD FAQPage — Kit "Apareça no Google e no ChatGPT" (INEMA, MIT)
+  Para: página que MOSTRA perguntas e respostas em texto visível.
+  Regra: cada pergunta e resposta aqui tem que estar escrita, igual, na página.
+  Desde 07/05/2026 o Google não mostra mais o destaque de FAQ no resultado;
+  o bloco continua válido e ajuda a deixar claro o que a página responde.
+  Para montar as perguntas: prompts/faq-perguntas-das-ias.md
+  Copie o bloco { "@type": "Question", ... } para cada pergunta a mais (vírgula entre eles).
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "TROQUE Quanto custa o conserto de uma bicicleta?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "TROQUE A revisão completa custa R$ 120 e leva 2 dias úteis. Troca de câmara: R$ 35, na hora."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "TROQUE Vocês atendem aos sábados?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "TROQUE Sim, das 8h às 12h, sem agendamento."
+      }
+    }
+  ]
+}
+</script>

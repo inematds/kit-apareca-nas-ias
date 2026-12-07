@@ -1,0 +1,46 @@
+confere.sh — Kit Apareça no Google e no ChatGPT (INEMA)
+Data: 06/12/2026 23:41 -03
+
+🌐 Site: https://inema.club
+  ✅ robots.txt existe (https://inema.club/robots.txt)
+  ✅ sitemap válido: https://www.inema.club/sitemap.xml (99 endereço(s) listados)
+  — Robôs de busca e de leitura a pedido (bloquear = sumir das respostas):
+  ✅ Googlebot liberado em / (regra própria)
+  ✅ Bingbot liberado em / (regra própria)
+  ✅ OAI-SearchBot liberado em / (regra própria)
+  ✅ ChatGPT-User liberado em / (regra geral *)
+  ✅ PerplexityBot liberado em / (regra própria)
+  ✅ Perplexity-User liberado em / (regra geral *)
+  ✅ Claude-SearchBot liberado em / (regra própria)
+  ✅ Claude-User liberado em / (regra geral *)
+  — Robôs de treino (liberar ou não é escolha sua; bloquear não tira você da busca):
+  ℹ️  GPTBot: liberado (regra geral *)
+  ℹ️  ClaudeBot: liberado (regra própria)
+  ℹ️  Google-Extended: liberado (regra geral *)
+  — A porta de verdade (CDN/firewall), teste rápido com o nome do robô:
+  ℹ️  fingindo ser OAI-SearchBot: HTTP 200 (indício: a CDN não barra pelo nome)
+  ℹ️  fingindo ser PerplexityBot: HTTP 200 (indício: a CDN não barra pelo nome)
+  ℹ️  fingindo ser ChatGPT-User: HTTP 200 (indício: a CDN não barra pelo nome)
+     (é só indício: o robô de verdade vem de IPs próprios, e a CDN pode tratá-lo diferente)
+  ℹ️  llms.txt existe (opcional: é uma proposta, não um padrão oficial; nenhuma IA promete ler)
+
+📄 Página: https://inema.club
+  ✅ responde 200 (text/html; charset=utf-8)
+  ✅ title (56 caracteres): "Aprender Inteligência Artificial na prática | INEMA.club"
+  ✅ meta description (134 caracteres): "Plataforma brasileira de formação prática em inteligência artificial, agentes e automação, com cursos, projetos, trilhas e comunidade."
+  ✅ sem noindex na página
+  ✅ um H1 só: "INEMA.CLUB Portal INEMA"
+  ✅ canonical: https://www.inema.club/
+  ✅ JSON-LD: 2 bloco(s); tipos: EducationalOrganization, PostalAddress, Country, WebPage, Organization, OfferCatalog, Person, WebSite
+
+📄 Página: https://www.inema.club/nossa-historia/
+  ✅ responde 200 (text/html; charset=utf-8)
+  ✅ title (79 caracteres; acima de ~65 pode ser cortado): "Nossa história: 30 anos ensinando tecnologia de graça — INEMA.CLUB | INEMA.club"
+  ✅ meta description (239 caracteres; acima de ~160 pode ser cortada): "De 1990 ao INEMA.CLUB: redes de computadores no interior do RS, palestras gratuitas em escolas desde 1998, o Road Show pelo estado, o portal INEMA de aventuras …"
+  ✅ sem noindex na página
+  ✅ um H1 só: "Nossa história: 30 anos ensinando tecnologia de graça"
+  ✅ canonical: https://www.inema.club/nossa-historia/
+  ✅ JSON-LD: 2 bloco(s); tipos: EducationalOrganization, PostalAddress, Country, WebPage, Organization, OfferCatalog, Person, Article
+
+Resumo: ✅ 24 · ❌ 0 · ℹ️  7 (informativo)
+Não dá para checar por aqui: Search Console, Bing Webmaster, velocidade, página Sobre, FAQ e links internos. Veja o checklist.md.

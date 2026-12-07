@@ -1,0 +1,46 @@
+# robots.txt modelo — Kit "Apareça no Google e no ChatGPT" (INEMA, inema.club, MIT)
+#
+# O que é: o aviso na porta do site dizendo quais robôs podem entrar.
+# Onde fica: na raiz do site, em https://seusite.com.br/robots.txt
+# Lembre: o robots.txt PEDE; quem IMPÕE é a CDN/firewall (Cloudflare etc.).
+#         Confira no painel dela se os robôs abaixo não estão barrados.
+# Linhas que começam com # são comentários: o robô ignora.
+#
+# COMO USAR: troque "seusite.com.br" pelo seu endereço e decida o bloco 3 (treino).
+
+# ---------- 1. Regra geral: todo mundo pode entrar ----------
+User-agent: *
+Allow: /
+# Se quiser esconder uma área (ex.: painel, carrinho), descomente e ajuste:
+# Disallow: /admin/
+# Disallow: /carrinho/
+# Atenção: o robô que tem bloco próprio (blocos 2 e 3) segue SÓ o bloco dele e ignora este.
+# Se você esconder uma área aqui, repita as mesmas linhas Disallow nos blocos 2 e 3.
+
+# ---------- 2. Busca e leitura a pedido: LIBERE ----------
+# Busca: montam o índice que as respostas usam. Bloquear = sumir das respostas daquela IA.
+# Leitura a pedido: entram quando alguém pede à IA para abrir o seu link.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+Allow: /
+
+# ---------- 3. Treino de modelos futuros: ESCOLHA SUA ----------
+# Bloquear treino em geral não tira você da busca. Não há resposta certa: é decisão de negócio.
+# Google-Extended é só uma palavra-chave do robots.txt; não muda nada na Busca do Google.
+# Escreva aqui o motivo da sua escolha, para quem vier depois:
+# Motivo: TROQUE (ex.: "conteúdo aberto, liberamos o treino")
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+Allow: /
+# Para bloquear o treino, troque a linha "Allow: /" acima por:
+# Disallow: /
+
+# ---------- 4. Onde está a lista de páginas ----------
+Sitemap: https://seusite.com.br/sitemap.xml

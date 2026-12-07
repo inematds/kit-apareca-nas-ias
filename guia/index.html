@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<!--
+  Guia (PT) do "Kit Apareça no Google e no ChatGPT". Versões: en/ e es/.
+  Números: só os do caso real em caso-inema-club.md (medição de 06/12/2026, 23:41).
+-->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apareça no Google e no ChatGPT — kit grátis do INEMA</title>
+<meta name="description" content="Kit grátis do INEMA para o seu site ser fácil de achar no Google e fácil de ler para o ChatGPT, o Gemini, o Perplexity e o Claude. Checklist de 15 itens, modelos prontos e um script que confere o site e marca ✅ ou ❌.">
+<meta property="og:title" content="Apareça no Google e no ChatGPT — kit grátis do INEMA">
+<meta property="og:description" content="O cliente pergunta à IA. A IA lê o seu site? O kit confere e mostra. Grátis no inema.club, direto na internet.">
+<meta property="og:image" content="https://inematds.github.io/kit-apareca-nas-ias/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/kit-apareca-nas-ias/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/kit-apareca-nas-ias/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/kit-apareca-nas-ias/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206;
+    --amb:#FACC15; --amb-t:#FACC15;
+    --link:#FACC15; --foco:#FACC15;
+    --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --ok:#4ade80; --bad:#F0918A;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb:#a16207; --amb-t:#1a1a22; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --ok:#15803d; --bad:#A83426;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  code,pre{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO: grade 2x2 — título | banner ; botões | foto */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .forte{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(1.05rem,1.9vw,1.3rem)/1.1 Sora,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.17rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .largo{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.m{max-width:760px;margin-top:24px}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .pub img{display:block;width:100%;height:auto;flex:none;aspect-ratio:3/2;object-fit:cover}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:30px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;border:2px solid var(--fill);color:var(--amb-t);font:800 1.35rem/42px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.15rem,2.1vw,1.4rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+  .analogia{margin-top:4px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+
+  /* as partes do kit */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:360px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .origem{color:var(--mut);font-size:.9rem}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .painel{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:16px}
+  .painel .ctl{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .painel .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .linhas{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+  .linhas li{display:flex;gap:10px;align-items:center;font-size:.93rem;padding:6px 8px;border-radius:8px;background:var(--card);border:1px solid var(--line)}
+  .linhas .ic{flex:none;width:22px;text-align:center;font-size:.95rem}
+  .linhas .dim{color:var(--mut)}
+  .conf li{opacity:.35;transition:opacity .3s}
+  .conf li.vis{opacity:1}
+  .conf li.bad{border-color:var(--bad)}
+  .placar{margin-top:10px;font:600 .9rem Sora,sans-serif;text-align:center;min-height:1.4em}
+  .legenda{color:var(--mut);font-size:.82rem;margin-top:8px;text-align:center}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;color:var(--mut);white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:40px;padding-top:30px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .tres-c{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.12rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:10px}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+  .questao .analogia{margin-top:18px}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font-size:.88rem;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}
+  .cmd{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .cmd h3{font-size:1.05rem;font-weight:800;margin-bottom:8px}
+  .cmd pre{margin:10px 0;padding:12px 14px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;font-size:.9rem;white-space:pre-wrap;overflow-wrap:anywhere}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+
+  /* vídeo */
+  .video-pendente{margin-top:22px;aspect-ratio:16/9;max-width:760px;border:1.5px dashed var(--dash);border-radius:16px;background:var(--bg2);display:grid;place-items:center;text-align:center;padding:20px;color:var(--mut);font:600 1rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.3rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+  .medido-lista{margin:22px 0 0;padding-left:1.2em;display:grid;gap:8px;max-width:52em}
+  #prova .sub{max-width:52em}
+
+  /* relacionados */
+  .rel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .rel a{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;color:var(--txt)}
+  .rel a:hover{border-color:var(--fill)}
+  .rel .tipo{font:600 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .rel b{font:800 1.02rem/1.25 Sora,sans-serif}
+  .rel span.d{color:var(--mut);font-size:.9rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "f2" "bot" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos,.tres-c,.duas{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .jl-viz{max-width:420px;width:100%;margin:0 auto}
+    .rel{grid-template-columns:1fr 1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .tag{margin-top:0}
+    .rel,.numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+  }
+</style>
+</head>
+<body>
+
+<div class="topo"><div class="wrap">
+  <span class="marca">
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <span class="sep" aria-hidden="true">-</span>
+    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+  </span>
+  <nav class="menu" aria-label="Seções">
+    <a href="#kit">O kit</a><a href="#importantes">Questões</a><a href="#comecar">Na prática</a><a href="#video">Vídeo</a><a href="#prova">Medido</a><a href="#relacionados">Cursos</a>
+  </nav>
+  <span class="lang" aria-label="Idioma">
+    <a class="on" href="./" aria-current="true">PT</a>
+    <a href="en/">EN</a>
+    <a href="es/">ES</a>
+  </span>
+</div></div>
+
+<!-- ========== TOPO ========== -->
+<header class="hero" id="top"><div class="wrap">
+  <div class="h-top">
+    <h1>
+      <span class="marcao"><span class="forte">Apareça</span> <span class="esp">no Google e no ChatGPT</span></span><span class="vh">: </span>
+      <span class="manchete"><span class="l">O cliente pergunta à IA.</span> <span class="l">A IA lê o seu site?</span> <span class="l"><em>O kit confere e mostra.</em></span></span>
+    </h1>
+    <p class="lead">Muita gente pergunta ao Google ou ao ChatGPT antes de escolher onde comprar. Se o robô não consegue entrar no seu site ou entender quem você é, você fica de fora da resposta. Este kit grátis confere o seu site, marca cada item com ✅ ou ❌ e diz onde corrigir, sem você precisar programar.</p>
+  </div>
+  <figure class="f2"><img src="assets/banner.jpg" alt="Apareça no Google e no ChatGPT: seu site fácil de achar e fácil de ler pelas IAs" width="1400" height="788"></figure>
+  <div class="h-bot">
+    <div class="cta">
+      <a class="btn" href="#comecar">Copiar o pedido e começar
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+      <a class="btn ghost" href="#prova">Ver o caso real</a>
+    </div>
+    <ul class="fatos">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis e aberto. Sem programar: checklist de 15 itens e modelos prontos.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Serve para site em WordPress, Wix, Shopify, Hostinger ou outro que você edite.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Medido no inema.club em 06/12/2026: ✅ 24 · ❌ 0.</span></li>
+    </ul>
+  </div>
+  <figure class="f1"><img src="assets/hero.jpg" alt="Uma vitrine iluminada sendo encontrada por uma lupa de busca e por balões de conversa de IA" width="1100" height="733"></figure>
+</div></header>
+
+<main>
+
+<!-- ========== EM UMA FRASE ========== -->
+<section id="resumo"><div class="wrap"><div class="col">
+  <p class="kicker">Em uma frase</p>
+  <p class="frase"><strong>Você quer que o seu site apareça quando alguém procura no Google ou pergunta ao ChatGPT, ao Gemini, ao Perplexity ou ao Claude.</strong> Este kit gratuito do INEMA tira os obstáculos que impedem esses robôs de entrar, ler e entender quem você é. Ele traz três partes:</p>
+  <ul class="tres-j">
+    <li><b>o checklist</b>: 15 itens, cada um com "como conferir" e "como corrigir";</li>
+    <li><b>o script que confere</b>: olha o seu site sozinho e marca ✅ ou ❌ em 10 desses itens;</li>
+    <li><b>os modelos prontos</b>: o aviso para os robôs, as fichas de quem você é, o prompt do FAQ e a planilha de antes e depois.</li>
+  </ul>
+  <p class="mut">O kit abre o caminho. Quem decide o que citar são o Google e as IAs.</p>
+</div></div></section>
+
+<!-- ========== PARA QUEM ========== -->
+<section id="quem"><div class="wrap">
+  <p class="kicker">Para quem</p>
+  <h2>É para você se tem um site e quer ser encontrado</h2>
+  <div class="publicos">
+    <article class="pub"><img src="assets/quem-negocio.jpg" alt="Dona de uma pequena loja confere o celular atrás do balcão" loading="lazy" width="760" height="507">
+      <h3>Você tem um pequeno negócio</h3>
+      <p>Loja, oficina, restaurante, salão. Quando alguém pergunta "onde tem um bom… perto de mim", o robô precisa achar o seu endereço, o horário e o que você faz.</p>
+      <p class="usa">Usa: <b>o script e a ficha de negócio local</b></p></article>
+    <article class="pub"><img src="assets/quem-criador.jpg" alt="Criador de conteúdo em casa, com notebook e câmera" loading="lazy" width="760" height="507">
+      <h3>Você cria conteúdo ou é freelancer</h3>
+      <p>Seus cursos, vídeos e serviços estão no site, mas não aparecem quando alguém pergunta sobre o seu assunto. O kit mostra o que está trancado.</p>
+      <p class="usa">Usa: <b>o checklist e as fichas de curso e vídeo</b></p></article>
+    <article class="pub"><img src="assets/quem-liberal.jpg" alt="Profissional liberal confere o tablet no próprio consultório" loading="lazy" width="760" height="507">
+      <h3>Você é profissional liberal</h3>
+      <p>Dentista, advogada, contador, arquiteto. As pessoas perguntam à IA antes de marcar. Um FAQ com as dúvidas reais deixa claro o que você responde.</p>
+      <p class="usa">Usa: <b>o prompt do FAQ e a página "Sobre"</b></p></article>
+  </div>
+</div></section>
+
+<!-- ========== COMO FUNCIONA ========== -->
+<section id="passos"><div class="wrap">
+  <figure class="largo"><img src="assets/banner-grade.jpg" alt="As peças do kit: porta aberta aos robôs, lista de páginas, título e descrição, ficha de quem você é, FAQ e conferência automática" loading="lazy" width="1400" height="788"></figure>
+  <hr class="risco">
+  <p class="kicker">Como funciona</p>
+  <h2>Como funciona, em 5 passos</h2>
+  <p class="sub">Você mede, corrige e mede de novo. A planilha guarda o antes e o depois de cada item.</p>
+  <div class="passos">
+    <article class="passo">
+      <header><span class="n">1</span><h3>Pegue o kit</h3></header>
+      <div class="quem"><span class="tag">Você</span><p>Abre o repositório no GitHub (a página pública onde o kit fica guardado) ou pede à sua IA para baixá-lo.</p></div>
+      <p class="porque"><span>Por quê</span>Tudo está numa pasta só: checklist, script, modelos e planilha.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">2</span><h3>Confira o seu site</h3></header>
+      <div class="quem"><span class="tag prog">O script</span><p>Visita o seu site como um robô visitaria e marca ✅ ou ❌ em 10 itens: título, descrição, a porta para os robôs, a lista de páginas e outros.</p></div>
+      <div class="quem"><span class="tag">Você</span><p>Anota o resultado na coluna "antes" da planilha.</p></div>
+      <p class="porque"><span>Por quê</span>Sem medir antes, você não sabe se a correção funcionou.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">3</span><h3>Corrija o que deu ❌</h3></header>
+      <div class="quem"><span class="tag">Você</span><p>Segue o checklist: cada item diz onde mexer no seu construtor de sites, com os modelos prontos do kit.</p></div>
+      <div class="quem"><span class="tag ia">A IA</span><p>Se você quiser, o seu assistente de IA explica cada ❌ e prepara o modelo com os seus dados.</p></div>
+      <p class="porque"><span>Por quê</span>Cada ❌ é um obstáculo para o robô entrar, ler ou entender você.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">4</span><h3>Faça o FAQ com perguntas de verdade</h3></header>
+      <div class="quem"><span class="tag ia">A IA</span><p>Com o prompt do kit e os seus dados reais, lista o que as pessoas perguntam às IAs sobre um negócio como o seu e escreve as respostas.</p></div>
+      <div class="quem"><span class="tag">Você</span><p>Risca o que ninguém perguntaria, confere cada resposta e publica no site.</p></div>
+      <p class="porque"><span>Por quê</span>O FAQ deixa claro o que você responde, para gente e para máquina.</p>
+    </article>
+    <article class="passo">
+      <header><span class="n">5</span><h3>Avise os buscadores e confira de novo</h3></header>
+      <div class="quem"><span class="tag">Você</span><p>Cadastra o site no Google Search Console e no Bing Webmaster Tools (os painéis grátis do Google e do Bing) e envia a lista de páginas.</p></div>
+      <div class="quem"><span class="tag prog">O script</span><p>Confere de novo. Você anota o "depois" e repete uma vez por mês.</p></div>
+      <p class="porque"><span>Por quê</span>Site muda: um plugin novo pode fechar a porta sem ninguém perceber.</p>
+    </article>
+  </div>
+</div></section>
+
+<!-- ========== AS 3 PARTES ========== -->
+<section id="kit"><div class="wrap">
+  <p class="kicker">As 3 partes</p>
+  <h2>O checklist, o script e os modelos</h2>
+  <p class="sub">Cada parte resolve um pedaço. O checklist diz o que conferir, o script confere sozinho, e os modelos já vêm prontos para você preencher.</p>
+  <div class="jeitos-l">
+
+    <article class="jeito-l">
+      <div class="jl-viz">
+        <div class="painel">
+          <ul class="linhas">
+            <li><span class="ic">⚙️</span><span>1 a 10: título, descrição, H1, lista de páginas, porta dos robôs…</span></li>
+            <li><span class="ic">👀</span><span>11. FAQ com respostas de verdade</span></li>
+            <li><span class="ic">👀</span><span>12. Página "Sobre"</span></li>
+            <li><span class="ic">👀</span><span>13. Search Console e Bing</span></li>
+            <li><span class="ic">👀</span><span>14. Velocidade</span></li>
+            <li><span class="ic">👀</span><span>15. Links internos</span></li>
+          </ul>
+          <p class="legenda">⚙️ o script confere · 👀 você confere</p>
+        </div>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Parte 1</p>
+        <h3>O checklist de 15 itens</h3>
+        <p class="bom">Para saber o que conferir e como consertar.</p>
+        <p>Cada item explica o que é em uma frase, como conferir (um clique no navegador) e como corrigir no seu construtor de sites. Os 10 primeiros o script confere; os 5 últimos são com você.</p>
+        <p class="analogia"><b>Como no dia a dia:</b> a lista da vistoria do carro. Farol, pneu, freio: cada item tem o jeito de testar e o que fazer se falhar.</p>
+        <ul class="chips"><li>15 itens</li><li>10 conferidos pelo script</li><li>5 com você</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="jl-viz">
+        <div class="painel" data-conf>
+          <div class="ctl"><span>seusite.com.br</span><button type="button" data-btn>Pausar</button></div>
+          <ul class="linhas conf">
+            <li><span class="ic" data-r="✅">·</span><span>Título da página</span></li>
+            <li><span class="ic" data-r="✅">·</span><span>Descrição da página</span></li>
+            <li><span class="ic" data-r="✅">·</span><span>Um título principal (H1) só</span></li>
+            <li><span class="ic" data-r="✅">·</span><span>Lista de páginas (sitemap)</span></li>
+            <li><span class="ic" data-r="✅">·</span><span>Porta para os robôs (robots.txt)</span></li>
+            <li><span class="ic" data-r="❌">·</span><span>Robôs de busca das IAs liberados</span></li>
+            <li><span class="ic" data-r="✅">·</span><span>Página não pede para sumir (noindex)</span></li>
+            <li><span class="ic" data-r="❌">·</span><span>Ficha de quem você é (JSON-LD)</span></li>
+          </ul>
+          <p class="placar" data-placar aria-live="off"></p>
+          <p class="legenda">Exemplo com um site fictício. O caso real está em "Medido".</p>
+        </div>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Parte 2</p>
+        <h3>O script que confere</h3>
+        <p class="bom">Para medir o site em segundos, antes e depois.</p>
+        <p>Um programa pequeno (o confere.sh) visita o seu site de fora, sem senha e sem pedir acesso, e lê a página como um robô lê. No fim imprime um relatório com ✅ e ❌ e um resumo. Ele só lê: não muda nada no seu site.</p>
+        <p class="analogia"><b>Como no dia a dia:</b> o fiscal que passa na calçada e confere a fachada: placa, horário na porta, porta aberta. Ele não entra no estoque, mas vê o que todo cliente vê.</p>
+        <ul class="chips"><li>só lê, não mexe</li><li>sem senha</li><li>testado no Linux</li></ul>
+      </div>
+    </article>
+
+    <article class="jeito-l">
+      <div class="jl-viz">
+        <div class="painel">
+          <ul class="linhas">
+            <li><span class="ic">🚪</span><span><b>robots.txt</b> <span class="dim">— o aviso na porta para os robôs</span></span></li>
+            <li><span class="ic">🪪</span><span><b>6 fichas</b> <span class="dim">— empresa, negócio local, FAQ, curso, vídeo, trilha de navegação</span></span></li>
+            <li><span class="ic">💬</span><span><b>prompt do FAQ</b> <span class="dim">— as perguntas que fazem às IAs</span></span></li>
+            <li><span class="ic">📊</span><span><b>planilha</b> <span class="dim">— antes e depois de cada item</span></span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="jl-txt">
+        <p class="num">Parte 3</p>
+        <h3>Os modelos prontos</h3>
+        <p class="bom">Para corrigir sem começar do zero.</p>
+        <p>O aviso para os robôs vem comentado: libera a busca e a leitura das IAs e deixa o treino como escolha sua. As fichas de dados estruturados (JSON-LD: um bloco escondido no código que diz às máquinas quem você é, o que oferece e onde fica) estão prontas e válidas. O prompt monta o FAQ só com os dados que você der.</p>
+        <p class="analogia"><b>Como no dia a dia:</b> o formulário do cartório já impresso. Você não escreve o documento, só preenche os campos com os seus dados.</p>
+        <ul class="chips"><li>1 robots.txt</li><li>6 fichas JSON-LD</li><li>1 prompt</li><li>1 planilha</li></ul>
+      </div>
+    </article>
+  </div>
+
+  <div class="tabela-wrap">
+  <table class="tabela">
+    <thead><tr><th></th><th>Checklist</th><th>Script</th><th>Modelos</th></tr></thead>
+    <tbody>
+      <tr><th>Faz o quê</th><td>diz o que conferir e como corrigir</td><td>confere sozinho e marca ✅ ou ❌</td><td>dão o texto pronto para colar</td></tr>
+      <tr><th>Quem usa</th><td>você, item por item</td><td>você roda, ou pede à sua IA</td><td>você ou a sua IA, com os seus dados</td></tr>
+      <tr><th>Cobre</th><td>os 15 itens</td><td>os itens 1 a 10</td><td>porta, fichas, FAQ e planilha</td></tr>
+      <tr><th>Mexe no site?</th><td>não: você decide</td><td>não: só lê</td><td>só quando você cola</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div></section>
+
+<!-- ========== QUESTÕES IMPORTANTES ========== -->
+<section id="importantes"><div class="wrap">
+  <p class="kicker">Questões importantes</p>
+  <h2>Três perguntas antes de começar</h2>
+
+  <div class="questao">
+    <h3 class="q-tit"><span>1</span>Isso garante que o ChatGPT vai citar o meu site?</h3>
+    <p class="sub">Não. Nenhum item garante que o ChatGPT, o Gemini, o Perplexity ou o Claude vão citar você: quem decide são eles. O kit tira os obstáculos. Sem eles resolvidos, a chance é zero; com eles resolvidos, você entra na disputa.</p>
+    <figure class="largo m"><img src="assets/questao-citar.jpg" alt="Um robô escolhe um livro numa estante iluminada enquanto uma pessoa segura o próprio livro esperando" loading="lazy" width="760" height="507"></figure>
+    <p class="analogia"><b>Como no dia a dia:</b> colocar o seu livro na estante da biblioteca, com capa e etiqueta certas. Ninguém garante que vão escolher o seu, mas livro guardado no depósito ninguém escolhe.</p>
+  </div>
+
+  <div class="questao">
+    <h3 class="q-tit"><span>2</span>Bloquear os robôs das IAs me protege ou me esconde?</h3>
+    <p class="sub">Depende de qual robô. Cada IA manda robôs com finalidades diferentes, e o kit separa os três tipos:</p>
+    <div class="tres-c">
+      <div class="bloco"><h3>Busca</h3><p class="mut">Procuram páginas para mostrar e citar nas respostas. Bloquear = sumir das respostas de busca daquela IA.</p></div>
+      <div class="bloco"><h3>Leitura a pedido</h3><p class="mut">Leem a sua página quando alguém cola o seu link na conversa. Bloquear = a IA não consegue ler nem quando o cliente pede.</p></div>
+      <div class="bloco"><h3>Treino</h3><p class="mut">Coletam texto para treinar modelos novos. Liberar ou não é escolha sua; bloquear não tira você da busca.</p></div>
+    </div>
+    <p class="analogia"><b>Como no dia a dia:</b> a porta da loja. Fechar para o cliente e para o entregador é perder venda. Não deixar o concorrente fotografar a vitrine é escolha sua.</p>
+  </div>
+
+  <div class="questao">
+    <h3 class="q-tit"><span>3</span>O que o script não vê?</h3>
+    <p class="sub">O script confere o que dá para ver de fora. Seis coisas ficam com você, nos itens 11 a 15 do checklist, e há um limite que vale saber.</p>
+    <figure class="largo m"><img src="assets/questao-naove.jpg" alt="Um inspetor com lanterna confere a fachada de uma loja à noite; o interior fica no escuro" loading="lazy" width="760" height="507"></figure>
+    <div class="duas">
+      <div class="bloco"><h3>Fica com você</h3><p class="mut">Search Console, Bing Webmaster, velocidade, página "Sobre", FAQ visível e links internos. O checklist diz como conferir cada um.</p></div>
+      <div class="bloco"><h3>O que só aparece no navegador</h3><p class="mut">O script lê a página que o servidor entrega. Se o seu site monta o título só depois de abrir no navegador, o script marca ❌, e alguns robôs também não veem.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ========== ANTES DE INSTALAR ========== -->
+<section id="precisa"><div class="wrap">
+  <p class="kicker">Antes de instalar</p>
+  <h2>O que você precisa ter, e o que o kit não promete</h2>
+  <div class="duas">
+    <div class="bloco">
+      <h3>Você precisa de</h3>
+      <ul class="lista sim">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Um site que você consegue editar.</strong><span>WordPress, Wix, Shopify, Hostinger ou outro.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Para rodar o script, um computador com Linux.</strong><span>Foi testado no Linux. No Mac, o programa que vem de fábrica é antigo e precisa ser trocado por um novo; a sua IA faz isso com o seu sim. No Windows não foi testado.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Um assistente de IA.</strong><span>ChatGPT, Claude ou outro, para o FAQ. Para o pedido pronto abaixo, o Claude Code ou o Codex.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><div><strong>Contas grátis no Google Search Console e no Bing Webmaster Tools.</strong><span>Para avisar os buscadores que o site existe.</span></div></li>
+      </ul>
+    </div>
+    <div class="bloco">
+      <h3>O kit não promete</h3>
+      <ul class="lista">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Que uma IA vai citar você.</strong><span>Quem decide o que citar são elas.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Mexer no seu site sozinho.</strong><span>O script só lê. As mudanças são suas, ou da sua IA com o seu sim.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Que o llms.txt funcione.</strong><span>Ele aparece como opcional: é uma proposta, não um padrão oficial, e nenhuma IA promete ler.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><div><strong>Ver o que só aparece no navegador.</strong><span>O script lê a página como o servidor entrega.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- ========== NA PRÁTICA ========== -->
+<section id="comecar"><div class="wrap"><div class="col">
+  <p class="kicker">Na prática</p>
+  <h2>Para começar, cole este pedido na sua IA</h2>
+  <ol class="tres">
+    <li><p>Abra o <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener">Claude Code</a> ou o <a href="https://developers.openai.com/codex" target="_blank" rel="noopener">Codex</a> no seu computador. São IAs que abrem arquivos e rodam programas, sempre pedindo licença.</p></li>
+    <li><p>Cole o pedido e troque o endereço pelo do seu site. A IA roda o script e explica cada ❌ em linguagem simples.</p></li>
+    <li><p>Diga sim só ao que fizer sentido. No fim ela confere de novo e preenche a planilha de antes e depois.</p></li>
+  </ol>
+  <div class="pedido">
+    <div class="pedido-barra">
+      <p>O texto é para a IA. Você só copia e troca o endereço.</p>
+      <button class="btn" id="copiar" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copiar o pedido</span></button>
+    </div>
+<pre id="pedidoTxt">Leia o repositório https://github.com/inematds/kit-apareca-nas-ias (o README, o checklist.md e o script ferramentas/confere.sh). Rode o script no meu site https://seusite.com.br e me explique cada ❌ em linguagem simples, dizendo onde mexer no meu construtor de sites. Depois confira comigo os itens 11 a 15 do checklist, que o script não vê. Não mude nada no meu site antes do meu sim. Com o meu sim: prepare o meu robots.txt a partir do modelo do kit, monte as fichas JSON-LD que servem para o meu negócio usando só os dados reais que eu der, e use o prompt do FAQ comigo. No fim, rode o script de novo e preencha a planilha de antes e depois.</pre>
+  </div>
+  <span class="vh" id="aviso" role="status" aria-live="polite"></span>
+
+  <div class="cmd">
+    <h3>Prefere rodar o script você mesmo?</h3>
+    <p class="mut">Na pasta do kit, abra o terminal (a janela de comandos) e troque o endereço pelo do seu site:</p>
+<pre>bash ferramentas/confere.sh https://seusite.com.br</pre>
+    <p class="mut">Dá para conferir mais de uma página de uma vez: ponha os endereços um depois do outro.</p>
+  </div>
+
+  <div class="cartoes3">
+    <div class="bloco"><h3>Quer só conferir, sem instalar nada?</h3><p class="mut">Não há versão online. Os itens do checklist dá para conferir à mão no navegador: abrir seusite.com.br/robots.txt, ver o código da página (Ctrl+U) e procurar o título.</p></div>
+    <div class="bloco"><h3>Onde baixar?</h3><p class="mut">Não há instalador: é uma pasta com textos, modelos e o script. Está no repositório <a href="https://github.com/inematds/kit-apareca-nas-ias" target="_blank" rel="noopener">github.com/inematds/kit-apareca-nas-ias</a>.</p></div>
+    <div class="bloco"><h3>É técnico?</h3><p class="mut">O passo a passo com cada comando, o que o script precisa e o processo completo estão no <a href="https://github.com/inematds/kit-apareca-nas-ias#readme" target="_blank" rel="noopener">README</a>.</p></div>
+  </div>
+</div></div></section>
+
+<!-- ========== VÍDEO ========== -->
+<section id="video"><div class="wrap">
+  <p class="kicker">Vídeo</p>
+  <h2>Entenda em poucos minutos</h2>
+  <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
+  <p class="video-pendente">Vídeo explicativo em produção</p>
+</div></section>
+
+<!-- ========== MEDIDO ========== -->
+<section id="prova"><div class="wrap">
+  <p class="kicker">Medido</p>
+  <h2>O caso real: o script rodado no inema.club</h2>
+  <p class="sub">Medição de 06/12/2026, 23:41 (horário de Brasília), com o próprio script do kit, sem mexer em nada no portal antes. Duas páginas: a <a href="https://inema.club" target="_blank" rel="noopener">página inicial</a> e a <a href="https://www.inema.club/nossa-historia/" target="_blank" rel="noopener">"Nossa história"</a>.</p>
+  <div class="numeros">
+    <div class="numero"><b>✅ 24</b><span>itens passaram: 10 do site, 7 da página inicial e 7 da página "Nossa história".</span></div>
+    <div class="numero"><b>❌ 0</b><span>nenhum item checável falhou.</span></div>
+    <div class="numero"><b>ℹ️ 7</b><span>informativos, que não contam como falha: robôs de treino, teste da porta e o llms.txt.</span></div>
+  </div>
+  <ul class="medido-lista mut">
+    <li>Dois avisos na página "Nossa história": título com 79 caracteres (acima de ~65 pode ser cortado) e descrição com 239 (acima de ~160 pode ser cortada). Passaram, com aviso.</li>
+    <li>Esta é a medição do "antes". O caso não diz nada sobre Search Console, velocidade, página "Sobre", FAQ e links internos, e não garante que o inema.club seja citado pelas IAs: mostra só que a porta está aberta e que a página se apresenta bem.</li>
+  </ul>
+  <p class="sub">A saída completa, sem edição, está no <a href="https://github.com/inematds/kit-apareca-nas-ias/blob/main/caso-inema-club.md" target="_blank" rel="noopener">caso do inema.club</a>.</p>
+</div></section>
+
+<!-- ========== CURSOS E KITS RELACIONADOS ========== -->
+<section id="relacionados"><div class="wrap">
+  <p class="kicker">Cursos e kits relacionados</p>
+  <h2>Para ir mais fundo, de graça</h2>
+  <div class="rel">
+    <a href="https://inematds.github.io/formacao-inemaseo-ias-v72/" target="_blank" rel="noopener"><span class="tipo">Curso</span><b>Formação inemaSEO 4: nas IAs</b><span class="d">Como aparecer nas respostas das IAs (AEO e GEO).</span></a>
+    <a href="https://inematds.github.io/formacao-inemaseo-fundacao-v72/" target="_blank" rel="noopener"><span class="tipo">Curso</span><b>inemaSEO fundação</b><span class="d">Porta dos robôs, lista de páginas, Search Console e endereço oficial.</span></a>
+    <a href="https://inematds.github.io/inemaseo-pratica/videos/" target="_blank" rel="noopener"><span class="tipo">Vídeos</span><b>inemaSEO na prática</b><span class="d">Os vídeos do inemaSEO aplicados.</span></a>
+    <a href="https://inematds.github.io/kit-quanto-cobrar/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Quanto Cobrar</b><span class="d">Kit grátis do INEMA.</span></a>
+    <a href="https://inematds.github.io/kit-prompt-fotografo/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Prompt Fotógrafo</b><span class="d">Kit grátis do INEMA.</span></a>
+    <a href="https://inematds.github.io/desafio-30-dias/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Desafio 30 Dias</b><span class="d">Kit grátis do INEMA.</span></a>
+    <a href="https://inematds.github.io/kit-sem-aparecer/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Kit Sem Aparecer</b><span class="d">Kit grátis do INEMA.</span></a>
+    <a href="https://inematds.github.io/atende-leads/guia/" target="_blank" rel="noopener"><span class="tipo">Kit</span><b>Atende Leads</b><span class="d">Kit grátis do INEMA.</span></a>
+  </div>
+</div></section>
+
+<!-- ========== PERGUNTAS ========== -->
+<section id="perguntas"><div class="wrap"><div class="col">
+  <p class="kicker">Perguntas</p>
+  <h2>Perguntas antes de começar</h2>
+  <div class="faq">
+    <details><summary>Preciso programar?</summary><p>Não. O checklist é para ler e seguir, e os modelos são para preencher. O script você roda com uma linha, ou pede à sua IA para rodar.</p></details>
+    <details><summary>Custa alguma coisa?</summary><p>O kit é grátis e aberto (licença MIT). O Google Search Console e o Bing Webmaster Tools também são grátis. A IA que você usar segue o plano que você já tem.</p></details>
+    <details><summary>Funciona com WordPress, Wix ou Shopify?</summary><p>Sim. O script confere o site pelo lado de fora, qualquer que seja o construtor. As correções você faz nos campos do seu construtor, como "Título SEO" ou "Descrição SEO".</p></details>
+    <details><summary>Já tenho um plugin de SEO. Ainda vale?</summary><p>Vale para conferir. O plugin preenche os campos; o script mostra o que de fato chega ao robô, e às vezes um plugin fecha a porta sem você perceber.</p></details>
+    <details><summary>Em quanto tempo eu apareço?</summary><p>Ninguém pode prometer um prazo: quem decide são o Google e as IAs. O kit mostra o que está no seu controle e mede o antes e o depois.</p></details>
+    <details><summary>Funciona no Windows ou no Mac?</summary><p>O script foi testado no Linux. No Mac, precisa de um bash mais novo que o de fábrica. No Windows não foi testado. O checklist e os modelos servem em qualquer computador.</p></details>
+  </div>
+</div></div></section>
+
+<!-- ========== FECHO ========== -->
+<section class="fecho"><div class="wrap">
+  <h2>E o seu site: a IA consegue ler quem você é?</h2>
+  <p>Confira hoje com o kit, grátis no <a href="https://inema.club" target="_blank" rel="noopener">inema.club</a>, direto na internet.</p>
+  <div class="cta"><a class="btn" href="#comecar">Ir para o pedido</a></div>
+</div></section>
+
+</main>
+
+<footer><div class="wrap">
+  <nav aria-label="Rodapé">
+    <span>Apareça no Google e no ChatGPT · kit do INEMA</span>
+    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a href="https://github.com/inematds/kit-apareca-nas-ias" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <button class="tema" id="tema" type="button">Tema claro</button>
+</div></footer>
+
+<script>
+(function(){
+  var K='kit-apareca-nas-ias-theme', b=document.body, t=document.getElementById('tema');
+  var L={claro:'Tema claro',escuro:'Tema escuro',copiado:'Copiado',aviso:'Pedido copiado.',sel:'Selecione o texto e copie',pausar:'Pausar',repetir:'Repetir',resumo:'Resumo:'};
+  function rot(){ t.textContent = b.classList.contains('light') ? L.escuro : L.claro; }
+  try{ if(localStorage.getItem(K)==='light') b.classList.add('light'); }catch(e){}
+  rot();
+  t.addEventListener('click',function(){
+    var l=b.classList.toggle('light'); rot();
+    try{ localStorage.setItem(K, l?'light':'dark'); }catch(e){}
+  });
+
+  /* copiar o pedido */
+  var bt=document.getElementById('copiar'), lb=document.getElementById('copiarTxt'),
+      tx=document.getElementById('pedidoTxt'), av=document.getElementById('aviso'), orig=lb.textContent, timer;
+  function ok(){ lb.textContent=L.copiado; av.textContent=L.aviso; clearTimeout(timer);
+    timer=setTimeout(function(){ lb.textContent=orig; av.textContent=''; },2500); }
+  function falhou(){ lb.textContent=L.sel; var r=document.createRange(); r.selectNodeContents(tx);
+    var s=window.getSelection(); s.removeAllRanges(); s.addRange(r); }
+  function direto(){
+    var a=document.createElement('textarea'); a.value=tx.textContent; a.setAttribute('readonly','');
+    a.style.position='fixed'; a.style.opacity='0'; document.body.appendChild(a); a.select();
+    var feito=false; try{ feito=document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(a); return feito;
+  }
+  bt.addEventListener('click',function(){
+    if(direto()){ ok(); return; }
+    var resolvido=false;
+    function fim(f){ return function(){ if(!resolvido){ resolvido=true; f(); } }; }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      try{ navigator.clipboard.writeText(tx.textContent).then(fim(ok), fim(falhou)); }catch(e){ fim(falhou)(); }
+      setTimeout(fim(falhou),1500);
+    }else{ falhou(); }
+  });
+
+  /* conferência animada: um loop rAF, pausado fora da tela; movimento reduzido = estado final parado */
+  var el=document.querySelector('[data-conf]'); if(!el) return;
+  var lis=[].slice.call(el.querySelectorAll('.conf li')), pl=el.querySelector('[data-placar]'), btn=el.querySelector('[data-btn]');
+  var PASSO=700, FIM=2600, total=lis.length*PASSO+FIM, tt=0, vis=false, play=true, rodando=false, ult=0;
+  var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function desenha(t){
+    var n=Math.min(lis.length, Math.floor(t/PASSO)), okc=0, bad=0;
+    lis.forEach(function(li,i){ var ic=li.querySelector('.ic'), r=ic.getAttribute('data-r');
+      if(i<n){ li.classList.add('vis'); ic.textContent=r; li.classList.toggle('bad',r==='❌'); if(r==='❌')bad++; else okc++; }
+      else{ li.classList.remove('vis','bad'); ic.textContent='·'; } });
+    pl.textContent = n>=lis.length ? L.resumo+' ✅ '+okc+' · ❌ '+bad : '';
+  }
+  btn.addEventListener('click',function(){
+    if(reduz){ desenha(total); return; }
+    play=!play; btn.textContent=play?L.pausar:L.repetir; if(play&&tt>=lis.length*PASSO) tt=0; kick();
+  });
+  if(reduz){ play=false; btn.textContent=L.repetir; desenha(total); return; }
+  function kick(){ if(!rodando&&vis&&play){ rodando=true; ult=performance.now(); requestAnimationFrame(loop); } }
+  function loop(now){ if(!vis||!play){ rodando=false; return; } tt+=Math.min(64,now-ult); ult=now; if(tt>=total) tt=0; desenha(tt); requestAnimationFrame(loop); }
+  if('IntersectionObserver' in window){ new IntersectionObserver(function(es){ vis=es[0].isIntersecting; kick(); },{threshold:.15}).observe(el); } else { vis=true; kick(); }
+  desenha(0);
+})();
+</script>
+</body>
+</html>

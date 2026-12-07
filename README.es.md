@@ -1,12 +1,18 @@
 # Kit Apareça no Google e no ChatGPT
 
+[![Kit Apareça no Google e no ChatGPT](guia/assets/banner-es.jpg)](https://inematds.github.io/kit-apareca-nas-ias/guia/es/)
+
 **Haz que tu sitio sea fácil de encontrar en Google y fácil de leer para ChatGPT, Gemini, Perplexity y Claude, sin ser programador.** Kit gratuito de INEMA, con checklist, plantillas listas y un script que revisa tu sitio por sí solo.
 
 🎬 Video: <!-- VIDEO -->
 
-📖 Guía: https://inematds.github.io/kit-apareca-nas-ias/guia/
+📖 Guía: https://inematds.github.io/kit-apareca-nas-ias/guia/es/
 
 [🇧🇷 Português](README.md) · [🇺🇸 English](README.en.md) · 🇪🇸 Español
+
+## Qué es
+
+Un kit gratuito de INEMA para quien tiene un sitio web y quiere ser encontrado cuando alguien busca en Google o le pregunta a ChatGPT, a Gemini, a Perplexity o a Claude. Elimina los obstáculos que impiden que estos robots entren, lean y entiendan quién eres: un checklist de 15 puntos (cada uno con cómo verificarlo y cómo corregirlo), un script que verifica por sí solo 10 de esos puntos y marca ✅ o ❌, y plantillas listas para corregir. No necesitas programar; para ejecutar el script, basta con una computadora con Linux. El kit no garantiza que una IA te vaya a citar: son ellas las que deciden.
 
 ## Para quién es
 
@@ -64,6 +70,7 @@ Para profundizar, gratis, en INEMA:
 - **Kit Prompt Fotógrafo:** https://inematds.github.io/kit-prompt-fotografo/guia/
 - **Desafio 30 Dias:** https://inematds.github.io/desafio-30-dias/guia/
 - **Kit Sem Aparecer:** https://inematds.github.io/kit-sem-aparecer/guia/
+- **Atende Leads:** https://inematds.github.io/atende-leads/guia/
 
 Todo abierto y gratuito en [inema.club](https://inema.club).
 

@@ -4,7 +4,7 @@
 
 **Haz que tu sitio sea fácil de encontrar en Google y fácil de leer para ChatGPT, Gemini, Perplexity y Claude, sin ser programador.** Kit gratuito de INEMA, con checklist, plantillas listas y un script que revisa tu sitio por sí solo.
 
-🎬 Video: <!-- VIDEO -->
+🎬 Video: https://www.youtube.com/watch?v=sadAWdoaq0Q
 
 📖 Guía: https://inematds.github.io/kit-apareca-nas-ias/guia/es/
 
